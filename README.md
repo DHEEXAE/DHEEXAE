@@ -64,15 +64,6 @@ class Dheeraj:
 
 ---
 
-## GITHUB STATISTICS
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=DHEEXAE&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=C5A46D&text_color=FFFFFF&icon_color=C5A46D" width="100%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DHEEXAE&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=C5A46D&text_color=FFFFFF" width="70%"/>
-
-</div>
 
 ---
 
