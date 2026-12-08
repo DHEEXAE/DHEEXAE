@@ -55,12 +55,54 @@ class Dheeraj:
 
 ## SELECTED PROJECTS
 
-| PROJECT | DESCRIPTION |
-|:--|:--|
-| 🛡️ PhishGuard | Machine-learning-powered phishing URL detection |
-| 🌐 Developer Portfolio | My personal portfolio website |
-| ⚡ To-Do App | A simple React + Vite productivity application |
-| 🚀 Cyber Twin | AI-powered predictive cybersecurity concept |
+<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🛡️ PhishGuard</h3>
+Machine-learning-powered phishing URL detection.
+
+<b>TECH:</b> Python · Machine Learning · JavaScript
+
+<a href="https://github.com/DHEEXAE/phishing-url-detector">EXPLORE PROJECT ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🌐 Developer Portfolio</h3>
+My personal developer portfolio.
+
+<b>TECH:</b> HTML · CSS · JavaScript
+
+<a href="https://github.com/DHEEXAE/DHEEXAE.github.io">EXPLORE PROJECT ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>⚡ To-Do App</h3>
+A productivity application built with React and Vite.
+
+<b>TECH:</b> React · Vite · JavaScript
+
+<a href="https://github.com/DHEEXAE/todo-app">EXPLORE PROJECT ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🚀 Cyber Twin</h3>
+An AI-powered predictive cybersecurity concept.
+
+<b>FOCUS:</b> AI · Cybersecurity
+
+</td>
+</tr>
+</table>
+</div>
+
+
 
 ---
 
