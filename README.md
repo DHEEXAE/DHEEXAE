@@ -1,118 +1,80 @@
-
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="DHEEXAE CR7 Banner"/>
+<img src="./assets/hero-banner.jpg" width="100%" alt="DHEEXAE Spider-Man workshop banner"/>
 
-<br/>
+# `DHEEXAE.`
 
-# D H E E X A E
+### somewhere between bugs & breakthroughs.
 
-### THE PURSUIT OF EXCELLENCE.
+**IT undergrad • Developer in progress • Building cool stuff.**
 
-`DEVELOPER` • `INNOVATOR` • `TECH ENTHUSIAST`
+*lowkey coding. highkey creating.*
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=3000&pause=1000&color=C5A46D&center=true&vCenter=true&width=500&lines=Building+ideas+into+reality.;Learning.+Building.+Improving.;Discipline+over+motivation." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=E63946&center=true&vCenter=true&width=500&lines=Building+things+that+matter.;Learning+one+bug+at+a+time.;Your+friendly+neighbourhood+developer." alt="Typing SVG"/>
 
 </div>
 
 ---
 
-## ABOUT ME
+## 🕸️ ABOUT ME
 
-```python
-class Dheeraj:
-    name = "Dheeraj R."
-    education = "B.Tech Information Technology"
-    interests = [
-        "Artificial Intelligence",
-        "Cybersecurity",
-        "Machine Learning",
-        "Internet of Things",
-        "Web Development"
-    ]
+- 🎓 B.Tech Information Technology student at Jeppiaar Institute of Technology.
+- 💻 Exploring software development and problem-solving.
+- 🧠 Interested in Artificial Intelligence, IoT and Cybersecurity.
+- 🐍 Currently learning Python and improving my coding skills.
+- 🚀 Turning ideas into projects, one commit at a time.
 
-    motto = "Dream big. Work hard. Stay consistent."
+---
 
-    def current_goal(self):
-        return "Building something meaningful."
-```
-
-## TECHNOLOGIES & TOOLS
+## ⚡ TECH STACK
 
 <p align="center">
-<img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=C5A46D"/>
-<img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=C5A46D"/>
-<img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=C5A46D"/>
-<img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=C5A46D"/>
-<img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=C5A46D"/>
-<img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=C5A46D"/>
-<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=C5A46D"/>
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,git,github,vscode&theme=dark" />
 </p>
 
 ---
 
-## SELECTED PROJECTS
+## 🧪 PROJECTS FROM THE WORKSHOP
+
+| Project | Description |
+|---|---|
+| 🔍 Phishing URL Detection | Exploring techniques to identify suspicious and potentially malicious URLs. |
+| 🧠 Cyber Twin | AI-powered predictive cybersecurity through behavioural monitoring. |
+| 🚗 Alcohol Detection & Engine Cut-off | A safety-focused system designed to detect alcohol and prevent engine operation. |
+| 🌱 Smart Sugarcane Disease Detection | Exploring technology for sugarcane disease identification. |
+
+---
+
+## 📊 GITHUB STATISTICS
 
 <div align="center">
-<table>
-<tr>
-<td width="50%" valign="top">
 
-<h3>🛡️ PhishGuard</h3>
-Machine-learning-powered phishing URL detection.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=DHEEXAE&show_icons=true&theme=transparent&hide_border=true&title_color=E63946&icon_color=1E90FF&text_color=FFFFFF&bg_color=00000000" />
 
-<b>TECH:</b> Python · Machine Learning · JavaScript
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DHEEXAE&layout=compact&theme=transparent&hide_border=true&title_color=E63946&text_color=FFFFFF&bg_color=00000000" />
 
-<a href="https://github.com/DHEEXAE/phishing-url-detector">EXPLORE PROJECT ↗</a>
+<img src="https://streak-stats.demolab.com?user=DHEEXAE&theme=transparent&hide_border=true&ring=E63946&fire=E63946&currStreakLabel=1E90FF" />
 
-</td>
-<td width="50%" valign="top">
-
-<h3>🌐 Developer Portfolio</h3>
-My personal developer portfolio.
-
-<b>TECH:</b> HTML · CSS · JavaScript
-
-<a href="https://github.com/DHEEXAE/DHEEXAE.github.io">EXPLORE PROJECT ↗</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>⚡ To-Do App</h3>
-A productivity application built with React and Vite.
-
-<b>TECH:</b> React · Vite · JavaScript
-
-<a href="https://github.com/DHEEXAE/todo-app">EXPLORE PROJECT ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🚀 Cyber Twin</h3>
-An AI-powered predictive cybersecurity concept.
-
-<b>FOCUS:</b> AI · Cybersecurity
-
-</td>
-</tr>
-</table>
 </div>
 
-
-
 ---
 
+## 🕷️ THE MINDSET
+
+<div align="center">
+
+*"Somewhere between the person I am and the developer I'm becoming."*
+
+**LEARN. BUILD. BREAK. FIX. REPEAT.**
+
+</div>
 
 ---
 
 <div align="center">
 
-### DISCIPLINE. DEDICATION. DETERMINATION.
+<img src="https://komarev.com/ghpvc/?username=DHEEXAE&label=PROFILE+VIEWS&color=e63946&style=flat-square" />
 
-`DHEEXAE.exe` — EST. 2026
+### `WITH GREAT CODE COMES GREAT RESPONSIBILITY.`
 
 </div>
